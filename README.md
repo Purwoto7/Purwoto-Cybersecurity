@@ -10,7 +10,7 @@ Junior Cybersecurity Engineer.
 
 I believe good defenders need to think like attackers. That's why I combine defensive and offensive learning:
 
-Blue team: building a home SOC lab with Elastic Stack and Sysmon to practice log collection, alert triage, and detection.
+Blue team: building a home SOC/SIEM lab to practice log collection, alert triage, and detection.
 
 Red team: practicing basic offensive techniques (reconnaissance, vulnerability scanning, simulating common attacks in an isolated lab) to see what attacks look like in the logs.
 
