@@ -4,7 +4,15 @@
 I am a recent graduate with a profound interest in technology and a dedication to solving complex problems.
 
 ## Objective
-My journey in computer science has led me to develop a passion for cybersecurity, and I am now eager to transition into this field, specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst.
+About Me
+
+I'm an Informatics Engineering graduate with a growing passion for cybersecurity, and I'm working toward a career as a 
+Junior Cybersecurity Engineer.
+
+I believe good defenders need to think like attackers. That's why I combine defensive and offensive learning:
+
+Blue team: building a home SOC lab with Elastic Stack and Sysmon to practice log collection, alert triage, and detection.
+Red team: practicing basic offensive techniques (reconnaissance, vulnerability scanning, simulating common attacks in an isolated lab) to see what attacks look like in the logs.
 
 ## Skills
 
@@ -22,7 +30,7 @@ My journey in computer science has led me to develop a passion for cybersecurity
 # Projects
 
 <div align="center">
-  <img src="https://img.shields.io/badge/🔥_Ofensif-E63946?style=for-the-badge&labelColor=E63946" alt="Ofensif"/>
+  <img src="https://img.shields.io/badge/🔥_Offensif-E63946?style=for-the-badge&labelColor=E63946" alt="Ofensif"/>
   <img src="https://img.shields.io/badge/🛡️_Defensif-1D3557?style=for-the-badge&labelColor=1D3557" alt="Defensif"/>
   <img src="https://img.shields.io/badge/💡_Inovatif-FF6B35?style=for-the-badge&labelColor=FF6B35" alt="Innovative"/>
 </div>
@@ -31,7 +39,7 @@ My journey in computer science has led me to develop a passion for cybersecurity
 
 ## 🔥 Ofensif Projects
 
-| # | Projects | Description | Tools | Status |
+| No | Projects | Description | Tools | Status |
 |---|--------|-------------|--------------|--------|
 | 01 | [Lab Sécurisé](./projects/01-h) | Infrastructure de test sécurisée | VMware, pfSense, ELK | ✅ Terminé |
 | 02 | [Pare-feu Enterprise](./projects/02-firewall) | Framework gestion firewall | Python, iptables, pfSense, FortiGate | 🔥 **80% - Récent** |
@@ -42,7 +50,7 @@ My journey in computer science has led me to develop a passion for cybersecurity
 
 ## 🛡️ Defensif Projects
 
-| # | Projects | Description | Tools | Status |
+| No | Projects | Description | Tools | Status |
 |---|--------|-------------|--------------|--------|
 | 01 | [Lab Sécurisé](./projects/01-h) | Infrastructure de test sécurisée | VMware, pfSense, ELK | ✅ Terminé |
 | 02 | [Pare-feu Enterprise](./projects/02-firewall) | Framework gestion firewall | Python, iptables, pfSense, FortiGate | 🔥 **80% - Récent** |
