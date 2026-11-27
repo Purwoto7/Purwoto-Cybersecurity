@@ -4,7 +4,6 @@
 I am a recent graduate with a profound interest in technology and a dedication to solving complex problems.
 
 ## Objective
-About Me
 
 I'm an Informatics Engineering graduate with a growing passion for cybersecurity, and I'm working toward a career as a 
 Junior Cybersecurity Engineer.
@@ -12,6 +11,7 @@ Junior Cybersecurity Engineer.
 I believe good defenders need to think like attackers. That's why I combine defensive and offensive learning:
 
 Blue team: building a home SOC lab with Elastic Stack and Sysmon to practice log collection, alert triage, and detection.
+
 Red team: practicing basic offensive techniques (reconnaissance, vulnerability scanning, simulating common attacks in an isolated lab) to see what attacks look like in the logs.
 
 ## Skills
