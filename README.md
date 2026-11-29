@@ -30,13 +30,13 @@ Red team: practicing basic offensive techniques (reconnaissance, vulnerability s
 # Projects
 
 <div align="center">
-  <img src="https://img.shields.io/badge/🛡️_Defensif-1D3557?style=for-the-badge&labelColor=1D3557" alt="Defensif"/>
-  <img src="https://img.shields.io/badge/🔥_Offensif-E63946?style=for-the-badge&labelColor=E63946" alt="Ofensif"/>
+  <img src="https://img.shields.io/badge/🛡️_Defensive -1D3557?style=for-the-badge&labelColor=1D3557" alt="Defensif"/>
+  <img src="https://img.shields.io/badge/🔥_Offensive-E63946?style=for-the-badge&labelColor=E63946" alt="Ofensif"/>
   <img src="https://img.shields.io/badge/💡_Inovatif-FF6B35?style=for-the-badge&labelColor=FF6B35" alt="Innovative"/>
 </div>
 
 ---
-## 🛡️ Defensif Projects
+## 🛡️ Defensive  Projects
 
 | No | Projects | Description | Tools | Status |
 |---|--------|-------------|--------------|--------|
@@ -44,7 +44,7 @@ Red team: practicing basic offensive techniques (reconnaissance, vulnerability s
 
 ---
 
-## 🔥 Ofensif Projects
+## 🔥 Offensive Projects
 
 | No | Projects | Description | Tools | Status |
 |---|--------|-------------|--------------|--------|
