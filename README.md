@@ -18,22 +18,29 @@ Red team: practicing basic offensive techniques (reconnaissance, vulnerability s
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
-| Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
-| Security Automation with Shuffle SOAR         | SOC Automation Lab|
-| Incident Response Planning and Execution      | SOC Automation Lab|
-| Case Management with TheHive                  | SOC Automation Lab|
-| Scripting and Automation for Threat Mitigation | SOC Automation Lab|
+| SIEM / log management                         | <a href="https://google.com">Detection Lab</a>|
+| Endpoint monitoring                           | <a href="https://google.com">Detection Lab</a>|
+|        | SOC Automation Lab|
+|     | SOC Automation Lab|
+|          | SOC Automation Lab|
+|  | SOC Automation Lab|
 
 ---
 
 # Projects
 
 <div align="center">
-  <img src="https://img.shields.io/badge/🔥_Offensif-E63946?style=for-the-badge&labelColor=E63946" alt="Ofensif"/>
   <img src="https://img.shields.io/badge/🛡️_Defensif-1D3557?style=for-the-badge&labelColor=1D3557" alt="Defensif"/>
+  <img src="https://img.shields.io/badge/🔥_Offensif-E63946?style=for-the-badge&labelColor=E63946" alt="Ofensif"/>
   <img src="https://img.shields.io/badge/💡_Inovatif-FF6B35?style=for-the-badge&labelColor=FF6B35" alt="Innovative"/>
 </div>
+
+---
+## 🛡️ Defensif Projects
+
+| No | Projects | Description | Tools | Status |
+|---|--------|-------------|--------------|--------|
+| 01 | [soc-siem-lab](./projects/01-h) |  | Elasticsearch, Kibana, Sysmon,Offensive tools | ✅ Terminé |
 
 ---
 
@@ -41,21 +48,8 @@ Red team: practicing basic offensive techniques (reconnaissance, vulnerability s
 
 | No | Projects | Description | Tools | Status |
 |---|--------|-------------|--------------|--------|
-| 01 | [Lab Sécurisé](./projects/01-h) | Infrastructure de test sécurisée | VMware, pfSense, ELK | ✅ Terminé |
-| 02 | [Pare-feu Enterprise](./projects/02-firewall) | Framework gestion firewall | Python, iptables, pfSense, FortiGate | 🔥 **80% - Récent** |
-| 03 | [Analyse Wireshark](./projects/03-analyse-t) | Analyse de trafic réseau | Wireshark, tcpdump | ✅ Terminé |
-| 04 | [IDS/IPS](./projects/04-ids-ips-) | Détection d'intrusions | Suricata, Snort | ✅ Terminé |
+| 01 | [soc-siem-lab](./projects/01-h) |  | Elasticsearch, Kibana, Sysmon,Offensive tools | ✅ Terminé |
 
----
-
-## 🛡️ Defensif Projects
-
-| No | Projects | Description | Tools | Status |
-|---|--------|-------------|--------------|--------|
-| 01 | [Lab Sécurisé](./projects/01-h) | Infrastructure de test sécurisée | VMware, pfSense, ELK | ✅ Terminé |
-| 02 | [Pare-feu Enterprise](./projects/02-firewall) | Framework gestion firewall | Python, iptables, pfSense, FortiGate | 🔥 **80% - Récent** |
-| 03 | [Analyse Wireshark](./projects/03-analyse-t) | Analyse de trafic réseau | Wireshark, tcpdump | ✅ Terminé |
-| 04 | [IDS/IPS](./projects/04-ids-ips-) | Détection d'intrusions | Suricata, Snort | ✅ Terminé |
 
 ---
 
