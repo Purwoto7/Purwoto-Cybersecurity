@@ -40,7 +40,7 @@ Red team: practicing basic offensive techniques (reconnaissance, vulnerability s
 
 | No | Projects | Description | Tools | Status |
 |---|--------|-------------|--------------|--------|
-| 01 | [soc-siem-lab](./projects/01-h) |  | Elasticsearch, Kibana, Sysmon,Offensive tools | ✅ Terminé |
+| 01 | [soc-siem-lab](./projects/01-h) |SOC/SIEM lab built on the Elastic Stack and Sysmon to detect simulated Windows attacks, with detection rules mapped to MITRE ATT&CK. | Elasticsearch, Kibana, Sysmon,Offensive tools | ✅ finished |
 
 ---
 
