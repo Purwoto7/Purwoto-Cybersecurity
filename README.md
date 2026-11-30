@@ -18,7 +18,7 @@ Red team: practicing basic offensive techniques (reconnaissance, vulnerability s
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| SIEM / log management, Endpoint monitoring     | <a href="https://google.com">Detection Lab</a>|
+| SIEM / log management, Endpoint monitoring    | soc-siem-lab |
 |                           | <a href="https://google.com">Detection Lab</a>|
 |        | SOC Automation Lab|
 |     | SOC Automation Lab|
