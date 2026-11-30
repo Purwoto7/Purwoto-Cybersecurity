@@ -40,7 +40,7 @@ Red team: practicing basic offensive techniques (reconnaissance, vulnerability s
 
 | No | Projects | Description | Tools | Status |
 |---|--------|-------------|--------------|--------|
-| 01 | [soc-siem-lab](https://github.com/Purwoto7/Purwoto-Cybersecurity/tree/4e67759a1617b058785064aa0d1552c47da14e6d/Defensive%20Projects/soc-siem-lab) |SOC/SIEM lab built on the Elastic Stack and Sysmon to detect simulated Windows attacks, with detection rules mapped to MITRE ATT&CK. | Elasticsearch, Kibana, Sysmon,Offensive tools | ✅ finished |
+| 01 | [soc-siem-lab](https://github.com/Purwoto7/Purwoto-Cybersecurity/tree/4e67759a1617b058785064aa0d1552c47da14e6d/Defensive%20Projects/soc-siem-lab) |SOC/SIEM lab built on the Elastic Stack and Sysmon to detect simulated Windows attacks, with detection rules mapped to MITRE ATT&CK. | Elasticsearch, Kibana, Sysmon,Offensive tools | 50% |
 
 ---
 
@@ -48,7 +48,7 @@ Red team: practicing basic offensive techniques (reconnaissance, vulnerability s
 
 | No | Projects | Description | Tools | Status |
 |---|--------|-------------|--------------|--------|
-| 01 | [soc-siem-lab](./projects/01-h) |  | Elasticsearch, Kibana, Sysmon,Offensive tools | ✅ Terminé |
+| 01 | [juice-shop-pentest](./projects/01-h) |  | Docker, OWASP ZAP, SQLMap, Browser DevTools |  |
 
 
 ---
