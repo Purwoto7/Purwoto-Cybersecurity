@@ -19,7 +19,7 @@ Red team: practicing basic offensive techniques (reconnaissance, vulnerability s
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
 | SIEM / log management, Endpoint monitoring    | soc-siem-lab |
-|                           | <a href="https://github.com/Purwoto7/Purwoto-Cybersecurity/tree/ec6d821928388e4f1c7ca906a38caaca7e76b23b/Offensive%20Projects/juice-shop-pentest">juice-shop-pentest</a>|
+| Penetration Testing                         | <a href="https://github.com/Purwoto7/Purwoto-Cybersecurity/tree/ec6d821928388e4f1c7ca906a38caaca7e76b23b/Offensive%20Projects/juice-shop-pentest">juice-shop-pentest</a>|
 |        | |
 |     | |
 |          | |
