@@ -48,7 +48,7 @@ Red team: practicing basic offensive techniques (reconnaissance, vulnerability s
 
 | No | Projects | Description | Tools | Status |
 |---|--------|-------------|--------------|--------|
-| 01 | [juice-shop-pentest](https://github.com/Purwoto7/Purwoto-Cybersecurity/tree/f9ee96ab8bf38074cc6e258ba4d2794cabb90a0d/Offensive%20Projects/juice-shop-pentest) | Penetration testing project on OWASP Juice Shop — identified and exploited a critical SQL Injection authentication bypass using OWASP ZAP,and SQLMap  | Docker, OWASP ZAP, SQLMap, Browser DevTools |  |
+| 01 | [juice-shop-pentest](https://github.com/Purwoto7/Purwoto-Cybersecurity/tree/f9ee96ab8bf38074cc6e258ba4d2794cabb90a0d/Offensive%20Projects/juice-shop-pentest) | Penetration testing project on OWASP Juice Shop — identified and exploited a critical SQL Injection authentication bypass using OWASP ZAP,and SQLMap  | Docker, OWASP ZAP, SQLMap, Browser DevTools | ✅ Finished |
 
 
 ---
